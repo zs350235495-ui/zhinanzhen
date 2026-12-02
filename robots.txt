@@ -1,6 +1,5 @@
 # tiziznz.com - 梯子指南针 爬虫抓取协议与 AI 索引规范
-# 注意：严禁在此 Disallow /go/ 或 /go.html，避免 Bing/Google Webmaster 报 Blocked by robots.txt 严重错误
-# 全站推广跳转依靠 /go.html 内的 meta noindex/nofollow 标签及链接上 rel="nofollow sponsored" 实现搜索引擎合规静默不收录
+# 禁止抓取 /go/ 302 站内中转路径，锁住站内 SEO 权重并防止爬虫顺着中转路径爬出站外
 User-agent: Googlebot
 Allow: /
 Allow: /css/
@@ -10,6 +9,7 @@ Allow: /*.svg$
 Allow: /*.webp$
 Allow: /*.png$
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: Bingbot
 Allow: /
@@ -20,31 +20,38 @@ Allow: /*.svg$
 Allow: /*.webp$
 Allow: /*.png$
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 # AI 搜索与智能知识问答爬虫全面放行 (E-E-A-T 权威实体检索)
 User-agent: GPTBot
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: ClaudeBot
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: Claude-Web
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: Applebot
 Allow: /
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 User-agent: *
 Allow: /
@@ -55,6 +62,7 @@ Allow: /*.svg$
 Allow: /*.webp$
 Allow: /*.png$
 Disallow: /cdn-cgi/
+Disallow: /go/
 
 # 站点地图与 LLM 知识索引
 Sitemap: https://tiziznz.com/sitemap.xml

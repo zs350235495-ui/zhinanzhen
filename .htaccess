@@ -28,8 +28,8 @@
   RewriteRule ^go/jilianyun$ https://poajufr.jilianat.homes/#/?code=jwCMOvQO [R=302,L]
   RewriteRule ^go/sujie$ https://momlise.szjtfp.xyz/#/?code=kcoensXG [R=302,L]
   RewriteRule ^go/kunpeng$ https://kunpengjiasu.com/#/register?code=WPugVZUe [R=302,L]
-  RewriteRule ^go/telegram$ https://t.me/huanqiuti8899 [R=302,L]
-  RewriteRule ^go/tg-kefu$ https://t.me/huanqiuti8899 [R=302,L]
+  RewriteRule ^go/telegram$ https://t.me/swbl1100 [R=302,L]
+  RewriteRule ^go/tg-kefu$ https://t.me/swbl1100 [R=302,L]
 
     # 1. 静态物理资源存在时直接响应，绝不重定向或重写回 index.html
   RewriteCond %{REQUEST_FILENAME} -f [OR]

@@ -1,6 +1,6 @@
 # RFC 9116 Security Policy for tiziznz.com
 Contact: mailto:huanqiuti1@gmail.com
-Contact: https://t.me/huanqiuti8899
+Contact: https://t.me/swbl1100
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: zh, en
 Canonical: https://tiziznz.com/.well-known/security.txt

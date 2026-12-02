@@ -1,10 +1,15 @@
 # ==============================================================================
-# tiziznz.com - 梯子指南针 AFF 推广链接 302 状态码临时重定向表
-# 支持平台: Cloudflare Pages / Netlify Web Server
-# 策略规范: 外部机场返佣链接 100% 隔离，保护核心页面 SEO 权重
+# tiziznz.com - 梯子指南针 Cloudflare Pages 原生重定向配置 (_redirects)
+# 说明: Cloudflare Pages 仅支持以 "/" 开头的相对路径作为 source，不支持在
+#       _redirects 中匹配域名或查询参数；若启用了 www.tiziznz.com 自定义域名，
+#       请在 Cloudflare Dashboard -> Rules -> Redirect Rules（"Redirect from
+#       WWW to Root" 模板）配置 301 跳转至 https://tiziznz.com（与 canonical 一致）。
 # ==============================================================================
 
-# 1. 路径格式重定向 (/go/xxx -> 目标机场官方直达)
+# 1. 301 永久跳转（集中站内权重）
+/index.html      /                                                301
+
+# 2. 302 临时跳转（站内中转包装外部机场推广链接）
 /go/huanqiuti    https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0    302
 /go/huanqiu      https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0    302
 /go/pinghaolian  https://cloud.runwayhz.com/                           302
@@ -22,29 +27,8 @@
 /go/jilianyun    https://poajufr.jilianat.homes/#/?code=jwCMOvQO      302
 /go/sujie        https://momlise.szjtfp.xyz/#/?code=kcoensXG          302
 /go/kunpeng      https://kunpengjiasu.com/#/register?code=WPugVZUe    302
-/go/telegram     https://t.me/huanqiuti8899                           302
-/go/tg-kefu      https://t.me/huanqiuti8899                           302
+/go/telegram     https://t.me/swbl1100                           302
+/go/tg-kefu      https://t.me/swbl1100                           302
 
-# 2. 查询参数格式重定向 (/go.html?id=xxx -> 目标机场官方直达，Netlify/CF Pages 规则)
-/go.html id=huanqiuti    https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0    302!
-/go.html id=huanqiu      https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0    302!
-/go.html id=pinghaolian  https://cloud.runwayhz.com/                           302!
-/go.html id=dalaoyun     https://ppsvip01.dalaoyunaff.com/#/?code=Iz1GlCVa     302!
-/go.html id=yunjiexian   https://pp01.yunjiexianaff.com/#/?code=6Y9vSMcc      302!
-/go.html id=shandianshu  https://ppsvip01.shandianshuaff.com/#/?code=QbLF8tjB 302!
-/go.html id=shenxing     https://pps123.shenxingaff.com/#/?code=6tQ7zHUc      302!
-/go.html id=liulianyun   https://123pp01.liulianyunaff.com/#/?code=MsZP3u7G   302!
-/go.html id=kuaili       https://iasfa.kuailitztz2.sbs/#/?code=e0cAmK7F       302!
-/go.html id=guangnianti  https://bk1dvc.guangnianertt1.homes/#/?code=PQhPFDhO 302!
-/go.html id=edgenode     https://zvbghs02.ztymforedge.lol/#/?code=mLLL6h6F    302!
-/go.html id=shunyun      https://ddd.jichang.best/#/register?code=nldUZaYc    302!
-/go.html id=kexinyun     https://asfasf.kexintztz2.sbs/#/?code=sFKkfEYs      302!
-/go.html id=yuntu        https://super.ytjcok.org/#/register?code=poKwFVtv    302!
-/go.html id=jilianyun    https://poajufr.jilianat.homes/#/?code=jwCMOvQO      302!
-/go.html id=sujie        https://momlise.szjtfp.xyz/#/?code=kcoensXG          302!
-/go.html id=kunpeng      https://kunpengjiasu.com/#/register?code=WPugVZUe    302!
-/go.html id=telegram     https://t.me/huanqiuti8899                           302!
-/go.html id=tg-kefu      https://t.me/huanqiuti8899                           302!
-
-# 3. 动态 fallback 兜底：未匹配到的 /go/* 转发至 /go.html
-/go/*    /go.html?id=:splat    302
+# 3. 兜底规则：未显式匹配的 /go/* 路径转发至 /go.html
+/go/*            /go.html?id=:splat                               302
