@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://tiziznz.com/blog.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -47,6 +47,12 @@
   </url>
 
   <!-- 深度技术研报与选型白皮书 -->
+  <url>
+    <loc>https://tiziznz.com/articles/2027-node-routing-egress-reputation-connectivity-guide.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+  </url>
   <url>
     <loc>https://tiziznz.com/articles/2026-xinshou-jichang-dingyue-kexueshangwang-zhinan.html</loc>
     <lastmod>2026-12-02</lastmod>

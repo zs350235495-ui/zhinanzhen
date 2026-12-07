@@ -626,6 +626,21 @@ export const featuredToolsData = [
 
 export const articlesData = [
   {
+    id: "2027-node-routing-egress-reputation-connectivity-guide",
+    title: "2027 节点路由选路、出口网络信誉与多场景业务连通工程深度指南",
+    excerpt: "立足节点路由选路、出口网络信誉与多场景业务连通工程视角，系统剖析跨洋骨干路由、IPLC/IEPL专线与中转/直连/BGP架构差异、ChatGPT/TikTok/流媒体解锁原理、客户端内核适配及排障 SOP。",
+    category: "路由选路与出口信誉",
+    categoryKey: "tutorials",
+    badgeType: "indigo",
+    platformKeys: ["windows", "mac", "android", "ios", "linux"],
+    protocolKeys: ["vless", "hysteria2", "tuic", "trojan"],
+    date: "2026-12-07",
+    readTime: "16 分钟深度阅读",
+    iconSvg: `<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" class="text-indigo-600"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
+    url: "articles/2027-node-routing-egress-reputation-connectivity-guide.html"
+  },
+
+  {
     id: "2026-xinshou-jichang-dingyue-kexueshangwang-zhinan",
     title: "2026 梯子推荐与新手入门指南：从订阅导入、分流配置到晚高峰稳连全流程",
     excerpt: "围绕“2026 梯子推荐”“稳定梯子推荐”“好用的梯子推荐”“科学上网软件推荐”以及“2026 机场推荐”“稳定机场推荐”“靠谱机场推荐”展开，系统讲解新手导入订阅、晚高峰选节点、分流隔离与防跑路自检清单。",
